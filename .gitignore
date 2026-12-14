@@ -1,0 +1,4 @@
+# Real client data and secrets never go to this public repository
+data/
+.env
+__pycache__/
