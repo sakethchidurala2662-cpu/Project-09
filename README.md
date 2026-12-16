@@ -48,6 +48,18 @@ you> Hi, I'm Asha from Demo Threads. Need 3 reels for a kurta launch by 5 Jan.
 
 The agent shows the lead fields and asks `Save this? [y/N]`. Only `y` saves.
 
+## Turn pasted chat into a Python script
+
+With `GEMINI_API_KEY` set, run:
+
+```bash
+python chat_to_script.py
+```
+
+Paste the chat, enter a blank line, then type `END`. The tool previews the
+generated Python source and saves it only after you answer `y`. Files go to
+`generated_scripts/` by default; set `CHAT_SCRIPT_OUTPUT` to change that folder.
+
 ## Settings
 
 | Variable | Default | Purpose |
